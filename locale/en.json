@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning Compressor",
+    "description": "Compresses the reasoning of the first completed assistant messages so later requests see shorter reasoning."
+  }
+}

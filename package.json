@@ -1,0 +1,62 @@
+{
+  "name": "dsh-cot-compress",
+  "version": "0.4.1",
+  "description": "Compress completed assistant reasoning into model-visible history for DeepSeek Harness, with a web UI for before/after comparison, runtime settings, and backfilling existing sessions.",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "reasoning",
+    "cot",
+    "compression",
+    "tokens"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./prompt": "./prompt.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "server-settings.js",
+    "prompt.js",
+    "client.js",
+    "tokenizer.js",
+    "cordis.patch.yml",
+    "disable.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "assets/deepseek-v41-tokenizer.json",
+    "assets/LICENSE-deepseek-tokenizer.txt",
+    "vendor/hf-tokenizers.mjs",
+    "vendor/LICENSE-hf-tokenizers.txt"
+  ],
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-session": "0.2.1-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  }
+}

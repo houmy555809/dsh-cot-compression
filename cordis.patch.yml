@@ -1,0 +1,26 @@
+# Bundle layer for dsh-cot-compress. Installed into a profile, this row is
+# enabled by default. Disable it with a --patch overlay:
+#
+#   - id: cot-compress
+#     disabled: true
+#
+# or edit the profile's cordis.patch.yml to override the row's config/disabled.
+- insert:
+    - id: cot-compress
+      name: dsh-cot-compress
+      config:
+        enabled: true
+        # provider: deepseek-official
+        # model: deepseek-flash
+        # promptVersion: cot-compress-v4
+        # maxMessages: 4
+        # minReasoningChars: 4000
+        # onlyToolCallMessages: false
+        # targetRatio: 0.12
+        # oversizeRetryRatio: 0.06
+        # maxRetainedTokenRatio: 0.25
+        # oversizeGuardMinInputTokens: 1000
+        # retryOversize: true
+        # stripReplayState: true
+        # waitForCompression: true
+        # timeoutMs: 60000

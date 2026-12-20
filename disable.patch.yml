@@ -1,0 +1,5 @@
+# Per-run baseline overlay: load the bundle's patch layer but disable its row,
+# so no plugin code runs. Use with:
+#   dsh --profile <name> --patch <abs path>/plugin/dsh-cot-compress/disable.patch.yml ...
+- id: cot-compress
+  disabled: true
